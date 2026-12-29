@@ -1,0 +1,54 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="About | LemonMilk"
+  description="LemonMilkのプロフィールと一次検証スタンスについて。"
+>
+  <section class="hero">
+    <h1>About</h1>
+    <p class="hero-lead">
+      LemonMilkは、国内外の主要スマートフォンを実機と一次情報にもとづいて比較・記録する個人検証メディアです。
+    </p>
+  </section>
+
+  <div class="prose">
+    <h2>一次検証スタンス</h2>
+    <ul>
+      <li>
+        <strong>実機・公式スペック基準：</strong>
+        掲載する数値・仕様は、公式発表および確認済みの一次データと一致するものだけを記載します。
+      </li>
+      <li>
+        <strong>誇張・未確認情報の排除：</strong>
+        ベンチマークの推測値や未確認の仕様を断定せず、過度な煽り表現は使いません。
+      </li>
+      <li>
+        <strong>段階的な追記運用：</strong>
+        まずは外観写真と主要スペックを先に公開し、撮影・検証が完了した作例や補足データを順次追記します。
+      </li>
+      <li>
+        <strong>プライバシー・安全性配慮：</strong>
+        公開前にすべての掲載画像からGPSを含むExifメタデータを完全に削除しています。
+      </li>
+    </ul>
+
+    <h2>連絡先・更新通知</h2>
+    <p>
+      記事の更新情報や比較の速報はX（旧Twitter）で発信しています。
+    </p>
+  </div>
+
+  <aside class="x-card" aria-label="Xプロフィール">
+    <p class="x-card-label">公式Xアカウント</p>
+    <a
+      href="https://x.com/LemonMilk5959"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="x-card-link"
+    >
+      @LemonMilk5959 (X) →
+    </a>
+  </aside>
+</BaseLayout>

@@ -1,0 +1,51 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const posts = (await getCollection('posts')).sort((a, b) => {
+  const dateDiff = b.data.pubDate.valueOf() - a.data.pubDate.valueOf();
+  if (dateDiff !== 0) return dateDiff;
+  return b.data.postNumber.localeCompare(a.data.postNumber);
+});
+
+const formatDate = (date: Date) =>
+  date
+    .toISOString()
+    .slice(0, 10)
+    .replaceAll('-', '.');
+---
+
+<BaseLayout title="LemonMilk — 実機比較・検証ログ">
+  <section class="hero">
+    <h1>LemonMilk</h1>
+    <p class="hero-lead">
+      実機比較と一次情報にもとづくスマートフォン検証ログ。軽量・簡潔にまとめています。
+    </p>
+  </section>
+
+  <section aria-label="記事一覧">
+    <ul class="post-list">
+      {posts.map((post) => (
+        <li>
+          <a href={`/posts/${post.id}/`} class="post-card">
+            <div class="post-meta">
+              <span class="post-badge">#{post.data.postNumber}</span>
+              <time datetime={post.data.pubDate.toISOString().slice(0, 10)}>
+                {formatDate(post.data.pubDate)}
+              </time>
+            </div>
+            <h2 class="post-card-title">{post.data.title}</h2>
+            <p class="post-card-desc">{post.data.description}</p>
+            {post.data.devices.length > 0 && (
+              <ul class="device-tags" aria-label="対象機種">
+                {post.data.devices.map((device) => (
+                  <li class="device-tag">{device}</li>
+                ))}
+              </ul>
+            )}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</BaseLayout>
