@@ -1,4 +1,5 @@
 ---
+import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 
@@ -25,27 +26,48 @@ const formatDate = (date: Date) =>
 
   <section aria-label="記事一覧">
     <ul class="post-list">
-      {posts.map((post) => (
-        <li>
-          <a href={`/posts/${post.id}/`} class="post-card">
-            <div class="post-meta">
-              <span class="post-badge">#{post.data.postNumber}</span>
-              <time datetime={post.data.pubDate.toISOString().slice(0, 10)}>
-                {formatDate(post.data.pubDate)}
-              </time>
-            </div>
-            <h2 class="post-card-title">{post.data.title}</h2>
-            <p class="post-card-desc">{post.data.description}</p>
-            {post.data.devices.length > 0 && (
-              <ul class="device-tags" aria-label="対象機種">
-                {post.data.devices.map((device) => (
-                  <li class="device-tag">{device}</li>
-                ))}
-              </ul>
-            )}
-          </a>
-        </li>
-      ))}
+      {posts.map((post) => {
+        const thumb = post.data.thumbnail ?? post.data.coverImage;
+        return (
+          <li>
+            <a
+              href={`/posts/${post.id}/`}
+              class:list={['post-card', { 'post-card--with-thumb': Boolean(thumb) }]}
+            >
+              {thumb && (
+                <div class="post-card-thumb">
+                  <Image
+                    src={thumb}
+                    alt={post.data.title}
+                    width={720}
+                    format="webp"
+                    loading="lazy"
+                    decoding="async"
+                    class="post-card-img"
+                  />
+                </div>
+              )}
+              <div class="post-card-body">
+                <div class="post-meta">
+                  <span class="post-badge">#{post.data.postNumber}</span>
+                  <time datetime={post.data.pubDate.toISOString().slice(0, 10)}>
+                    {formatDate(post.data.pubDate)}
+                  </time>
+                </div>
+                <h2 class="post-card-title">{post.data.title}</h2>
+                <p class="post-card-desc">{post.data.description}</p>
+                {post.data.devices.length > 0 && (
+                  <ul class="device-tags" aria-label="対象機種">
+                    {post.data.devices.map((device) => (
+                      <li class="device-tag">{device}</li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            </a>
+          </li>
+        );
+      })}
     </ul>
   </section>
 </BaseLayout>

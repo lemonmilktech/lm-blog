@@ -6,6 +6,7 @@ pubDate: 2026-12-29
 devices:
   - "iPhone 18 Pro"
   - "Xiaomi 15 Ultra"
+thumbnail: "../../assets/images/001/night-wide-15ultra.jpg"
 ---
 
 ## 1. 導入：可変絞りを得たiPhoneは、型落ちUltraに勝てるのか
