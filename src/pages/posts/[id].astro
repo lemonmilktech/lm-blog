@@ -66,4 +66,69 @@ const formatDate = (date: Date) =>
       </a>
     </aside>
   </article>
+
+  <div
+    id="lightbox"
+    class="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-label="画像拡大表示"
+    hidden
+  >
+    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="閉じる">
+      ×
+    </button>
+    <img id="lightbox-img" class="lightbox-img" src="" alt="" />
+    <p id="lightbox-caption" class="lightbox-caption"></p>
+  </div>
+
+  <script is:inline>
+    (() => {
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const lightboxCaption = document.getElementById('lightbox-caption');
+      const closeBtn = document.getElementById('lightbox-close');
+      if (!lightbox || !lightboxImg || !lightboxCaption || !closeBtn) return;
+
+      const openLightbox = (img) => {
+        const figure = img.closest('figure');
+        const figcaption = figure ? figure.querySelector('figcaption') : null;
+        const captionText =
+          (figcaption && figcaption.textContent ? figcaption.textContent.trim() : '') ||
+          img.alt ||
+          '';
+
+        lightboxImg.src = img.currentSrc || img.src;
+        lightboxImg.alt = img.alt || '';
+        lightboxCaption.textContent = captionText;
+        lightboxCaption.hidden = captionText.length === 0;
+
+        lightbox.hidden = false;
+        lightbox.classList.add('is-open');
+        document.body.classList.add('lightbox-open');
+        closeBtn.focus();
+      };
+
+      const closeLightbox = () => {
+        if (!lightbox.classList.contains('is-open')) return;
+        lightbox.classList.remove('is-open');
+        lightbox.hidden = true;
+        lightboxImg.removeAttribute('src');
+        lightboxImg.alt = '';
+        document.body.classList.remove('lightbox-open');
+      };
+
+      document.querySelectorAll('article img').forEach((img) => {
+        img.addEventListener('click', () => openLightbox(img));
+      });
+
+      closeBtn.addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) closeLightbox();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeLightbox();
+      });
+    })();
+  </script>
 </BaseLayout>
