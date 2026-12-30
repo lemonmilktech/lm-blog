@@ -40,15 +40,34 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     </p>
   </div>
 
-  <aside class="x-card" aria-label="Xプロフィール">
-    <p class="x-card-label">公式Xアカウント</p>
-    <a
-      href="https://x.com/LemonMilk5959"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="x-card-link"
-    >
-      @LemonMilk5959 (X) →
-    </a>
+  <aside class="x-card" aria-label="SNS・連絡先">
+    <p class="x-card-label">公式SNS・連絡先</p>
+    <ul class="contact-list">
+      <li>
+        <a
+          href="https://x.com/LemonMilk5959"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="x-card-link"
+        >
+          X (@LemonMilk5959) →
+        </a>
+      </li>
+      <li>
+        <a
+          href="https://www.instagram.com/lemonmilk.tech/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="x-card-link"
+        >
+          Instagram (@lemonmilk.tech) →
+        </a>
+      </li>
+      <li>
+        <a href="mailto:lemonmilk.tech@gmail.com" class="x-card-link">
+          Email (lemonmilk.tech@gmail.com) →
+        </a>
+      </li>
+    </ul>
   </aside>
 </BaseLayout>
