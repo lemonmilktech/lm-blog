@@ -58,22 +58,105 @@ iPhoneも17 Proから継続して新しい望遠センサーを採用し、16 Pr
 * **3倍望遠（テレマクロ）：** センサーサイズ自体は18 Proの望遠と大差ないが、**最短10cmのテレマクロ対応**という独自の強みを持つ。個人的にはメインカメラよりも使用頻度が高いレンズだ。
 * **4.3倍望遠（200MP・1/1.4型）：** 現状でもトップクラスの大型センサーにより、デジタルズーム15倍までは実用レベルで綺麗で、自然な光学ボケも得られる。ただしデジタルズームの補正処理自体はOPPOやHONORと比べるとやや不得意な印象もあるため、過信は禁物だ。
 
-<!-- 作例追記用テンプレート（画像を src/assets/images/001/ に配置し prep_images.py 実行後にコメント解除）
+### 実機作例比較（夜景）
+
+※まずは夜間作例を先行公開（昼間作例は後日追記予定）
+
+#### 広角（1倍）
+
 <div class="compare-grid">
 <figure class="compare-item">
 
-![iPhone 18 Pro 広角作例](../../assets/images/001/sample-wide-iphone.jpg)
+![iPhone 18 Pro 夜景 広角1倍](../../assets/images/001/night-wide-18pro.jpg)
 
-<figcaption>iPhone 18 Pro（広角・1x）</figcaption>
+<figcaption>iPhone 18 Pro（広角 1倍）</figcaption>
 </figure>
 <figure class="compare-item">
 
-![Xiaomi 15 Ultra 広角作例](../../assets/images/001/sample-wide-xiaomi.jpg)
+![Xiaomi 15 Ultra 夜景 広角1倍](../../assets/images/001/night-wide-15ultra.jpg)
 
-<figcaption>Xiaomi 15 Ultra（広角・1x）</figcaption>
+<figcaption>Xiaomi 15 Ultra（広角 1倍）</figcaption>
 </figure>
 </div>
--->
+
+#### 超広角（0.5倍 / 0.6倍）
+
+<div class="compare-grid">
+<figure class="compare-item">
+
+![iPhone 18 Pro 夜景 超広角0.5倍](../../assets/images/001/night-ultrawide-18pro.jpg)
+
+<figcaption>iPhone 18 Pro（超広角 0.5倍）</figcaption>
+</figure>
+<figure class="compare-item">
+
+![Xiaomi 15 Ultra 夜景 超広角0.6倍](../../assets/images/001/night-ultrawide-15ultra.jpg)
+
+<figcaption>Xiaomi 15 Ultra（超広角 0.6倍）</figcaption>
+</figure>
+</div>
+
+#### 光学望遠（4倍 / 4.3倍）
+
+<div class="compare-grid">
+<figure class="compare-item">
+
+![iPhone 18 Pro 夜景 望遠4倍](../../assets/images/001/night-tele4x-18pro.jpg)
+
+<figcaption>iPhone 18 Pro（望遠 4倍）</figcaption>
+</figure>
+<figure class="compare-item">
+
+![Xiaomi 15 Ultra 夜景 望遠4.3倍](../../assets/images/001/night-tele43x-15ultra.jpg)
+
+<figcaption>Xiaomi 15 Ultra（望遠 4.3倍）</figcaption>
+</figure>
+</div>
+
+#### 望遠 3倍（Xiaomi 15 Ultra 単独搭載）
+
+<div class="compare-grid">
+<figure class="compare-item">
+
+![Xiaomi 15 Ultra 夜景 望遠3倍](../../assets/images/001/night-tele3x-15ultra.jpg)
+
+<figcaption>Xiaomi 15 Ultra（望遠 3倍 / テレマクロレンズ）</figcaption>
+</figure>
+</div>
+
+#### デジタルズーム 10倍
+
+<div class="compare-grid">
+<figure class="compare-item">
+
+![iPhone 18 Pro 夜景 デジタル10倍](../../assets/images/001/night-zoom10x-18pro.jpg)
+
+<figcaption>iPhone 18 Pro（デジタル 10倍）</figcaption>
+</figure>
+<figure class="compare-item">
+
+![Xiaomi 15 Ultra 夜景 デジタル10倍](../../assets/images/001/night-zoom10x-15ultra.jpg)
+
+<figcaption>Xiaomi 15 Ultra（デジタル 10倍）</figcaption>
+</figure>
+</div>
+
+#### 最大倍率ズーム
+
+<div class="compare-grid">
+<figure class="compare-item">
+
+![iPhone 18 Pro 夜景 最大倍率](../../assets/images/001/night-maxzoom-18pro.jpg)
+
+<figcaption>iPhone 18 Pro（最大倍率）</figcaption>
+</figure>
+<figure class="compare-item">
+
+![Xiaomi 15 Ultra 夜景 最大倍率](../../assets/images/001/night-maxzoom-15ultra.jpg)
+
+<figcaption>Xiaomi 15 Ultra（最大倍率）</figcaption>
+</figure>
+</div>
 
 ### 前面カメラ（18 Proの圧勝）
 前面カメラに関しては、立場が完全に逆転して **iPhone 18 Proの圧勝** だ。前作から搭載された正方形センサーによるセンターフレーム機能に加え、ProRAWやLog撮影にも対応しており、スマホ全体で見てもトップレベルにある。
