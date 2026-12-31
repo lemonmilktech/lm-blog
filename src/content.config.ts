@@ -13,6 +13,7 @@ const posts = defineCollection({
       devices: z.array(z.string()).default([]),
       thumbnail: image().optional(),
       coverImage: image().optional(),
+      ogImage: z.string().optional(),
     }),
 });
 

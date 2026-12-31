@@ -24,7 +24,7 @@ const formatDate = (date: Date) =>
   title={`${post.data.title} | LemonMilk`}
   description={post.data.description}
   ogType="article"
-  ogImage={post.data.thumbnail ?? post.data.coverImage}
+  ogImage={post.data.ogImage ?? post.data.thumbnail ?? post.data.coverImage}
 >
   <a href="/" class="back-link">← 記事一覧</a>
 
