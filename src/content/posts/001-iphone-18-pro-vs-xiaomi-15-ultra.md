@@ -59,9 +59,107 @@ iPhoneも17 Proから継続して新しい望遠センサーを採用し、16 Pr
 * **3倍望遠（テレマクロ）：** センサーサイズ自体は18 Proの望遠と大差ないが、**最短10cmのテレマクロ対応**という独自の強みを持つ。個人的にはメインカメラよりも使用頻度が高いレンズだ。
 * **4.3倍望遠（200MP・1/1.4型）：** 現状でもトップクラスの大型センサーにより、デジタルズーム15倍までは実用レベルで綺麗で、自然な光学ボケも得られる。ただしデジタルズームの補正処理自体はOPPOやHONORと比べるとやや不得意な印象もあるため、過信は禁物だ。
 
-### 実機作例比較（夜景）
+### 実機作例比較（昼間・西新宿定点）
 
-※まずは夜間作例を先行公開（昼間作例は後日追記予定）
+【要追記：ここに所感を記入】
+
+#### 広角（1倍）
+
+<div class="compare-grid">
+<figure class="compare-item">
+
+![iPhone 18 Pro 昼間 広角1倍](../../assets/images/001/day-wide-18pro.jpg)
+
+<figcaption>iPhone 18 Pro（昼間・広角 1倍）</figcaption>
+</figure>
+<figure class="compare-item">
+
+![Xiaomi 15 Ultra 昼間 広角1倍](../../assets/images/001/day-wide-15ultra.jpg)
+
+<figcaption>Xiaomi 15 Ultra（昼間・広角 1倍）</figcaption>
+</figure>
+</div>
+
+#### 超広角（0.5倍 / 0.6倍）
+
+<div class="compare-grid">
+<figure class="compare-item">
+
+![iPhone 18 Pro 昼間 超広角0.5倍](../../assets/images/001/day-ultrawide-18pro.jpg)
+
+<figcaption>iPhone 18 Pro（昼間・超広角 0.5倍）</figcaption>
+</figure>
+<figure class="compare-item">
+
+![Xiaomi 15 Ultra 昼間 超広角0.6倍](../../assets/images/001/day-ultrawide-15ultra.jpg)
+
+<figcaption>Xiaomi 15 Ultra（昼間・超広角 0.6倍）</figcaption>
+</figure>
+</div>
+
+#### 光学望遠（4倍 / 4.3倍）
+
+<div class="compare-grid">
+<figure class="compare-item">
+
+![iPhone 18 Pro 昼間 望遠4倍](../../assets/images/001/day-tele4x-18pro.jpg)
+
+<figcaption>iPhone 18 Pro（昼間・望遠 4倍）</figcaption>
+</figure>
+<figure class="compare-item">
+
+![Xiaomi 15 Ultra 昼間 望遠4.3倍](../../assets/images/001/day-tele43x-15ultra.jpg)
+
+<figcaption>Xiaomi 15 Ultra（昼間・望遠 4.3倍）</figcaption>
+</figure>
+</div>
+
+#### 望遠 3倍（Xiaomi 15 Ultra 単独搭載）
+
+<div class="compare-grid">
+<figure class="compare-item">
+
+![Xiaomi 15 Ultra 昼間 望遠3倍](../../assets/images/001/day-tele3x-15ultra.jpg)
+
+<figcaption>Xiaomi 15 Ultra（昼間・望遠 3倍 / テレマクロレンズ）</figcaption>
+</figure>
+</div>
+
+#### デジタルズーム 10倍
+
+<div class="compare-grid">
+<figure class="compare-item">
+
+![iPhone 18 Pro 昼間 デジタル10倍](../../assets/images/001/day-zoom10x-18pro.jpg)
+
+<figcaption>iPhone 18 Pro（昼間・デジタル 10倍）</figcaption>
+</figure>
+<figure class="compare-item">
+
+![Xiaomi 15 Ultra 昼間 デジタル10倍](../../assets/images/001/day-zoom10x-15ultra.jpg)
+
+<figcaption>Xiaomi 15 Ultra（昼間・デジタル 10倍）</figcaption>
+</figure>
+</div>
+
+#### 最大倍率ズーム（40倍 / 120倍）
+
+<div class="compare-grid">
+<figure class="compare-item">
+
+![iPhone 18 Pro 昼間 最大倍率40倍](../../assets/images/001/day-maxzoom-18pro.jpg)
+
+<figcaption>iPhone 18 Pro（昼間・最大倍率 40倍）</figcaption>
+</figure>
+<figure class="compare-item">
+
+![Xiaomi 15 Ultra 昼間 最大倍率120倍](../../assets/images/001/day-maxzoom-15ultra.jpg)
+
+<figcaption>Xiaomi 15 Ultra（昼間・最大倍率 120倍）</figcaption>
+</figure>
+</div>
+
+### 実機作例比較（夜景）
 
 #### 広角（1倍）
 
@@ -163,6 +261,25 @@ iPhoneも17 Proから継続して新しい望遠センサーを採用し、16 Pr
 前面カメラに関しては、立場が完全に逆転して **iPhone 18 Proの圧勝** だ。前作から搭載された正方形センサーによるセンターフレーム機能に加え、ProRAWやLog撮影にも対応しており、スマホ全体で見てもトップレベルにある。
 
 対する15 Ultraも十分綺麗ではあるが、こうした機能はなくAFにも非対応のため、あくまでおまけ程度に割り切るのが妥当だ。
+
+<!-- 前面カメラ作例追記用テンプレート（画像を src/assets/images/001/ に配置し prep_images.py 実行後にコメント解除）
+【要追記：ここに所感を記入】
+
+<div class="compare-grid">
+<figure class="compare-item">
+
+![iPhone 18 Pro 前面カメラ](../../assets/images/001/front-18pro.jpg)
+
+<figcaption>iPhone 18 Pro（前面カメラ）</figcaption>
+</figure>
+<figure class="compare-item">
+
+![Xiaomi 15 Ultra 前面カメラ](../../assets/images/001/front-15ultra.jpg)
+
+<figcaption>Xiaomi 15 Ultra（前面カメラ）</figcaption>
+</figure>
+</div>
+-->
 
 ### 静止画の総評
 写真作品として撮りたいなら圧倒的に **Xiaomi 15 Ultra** だ。トップクラスの解像感とLeicaコラボの表現力は今でも替えが効かない。一方、何にでも対応できる優等生は **iPhone 18 Pro** 一択。特に一般層に対しては、**どのカメラを使っても安定して85点を叩き出せるiPhone**を勧める。
