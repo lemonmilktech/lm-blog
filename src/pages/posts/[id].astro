@@ -20,7 +20,12 @@ const formatDate = (date: Date) =>
     .replaceAll('-', '.');
 ---
 
-<BaseLayout title={`${post.data.title} | LemonMilk`} description={post.data.description}>
+<BaseLayout
+  title={`${post.data.title} | LemonMilk`}
+  description={post.data.description}
+  ogType="article"
+  ogImage={post.data.thumbnail ?? post.data.coverImage}
+>
   <a href="/" class="back-link">← 記事一覧</a>
 
   <article>
